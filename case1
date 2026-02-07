@@ -1,0 +1,15 @@
+# практика кейс 1
+arr = [3, -2, 8, -5, 10, -1, 4]
+
+min_i = arr.index(min(arr))
+max_i = arr.index(max(arr))
+
+start = min(min_i, max_i) + 1
+end = max(min_i, max_i)
+
+sum = 0
+for i in range(start, end):
+    if arr[i] < 0:
+        sum += arr[i]
+
+print(sum)
